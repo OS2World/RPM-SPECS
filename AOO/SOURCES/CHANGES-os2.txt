@@ -1,0 +1,7 @@
+OpenOffice for OS/2 and ArcaOS - package changes
+================================================
+
+4.1.16-1.ime_test2 (2026-12-23)
+- First package, from the netlabs IME test 2 build.
+- Desktop icon; folder under Installed Software with the applications and
+  documents.
