@@ -16,6 +16,10 @@ to build.
 The build scripts expect the repository at `D:\Projects\RPM`; change `TOP` in
 `build_rpm.cmd` otherwise.
 
-`Dooble/SOURCES/LICENSE` and `dooble.png` come from the Dooble project
-(https://github.com/textbrowser/dooble). No licence has been chosen yet for the
-packaging scripts.
+## Licence
+
+The packaging scripts are under the BSD 3-Clause licence, see [`LICENSE`](LICENSE).
+
+It does not cover the packaged programs. `Dooble/SOURCES/LICENSE`, `dooble.png`
+and the icons made from it come from the Dooble project
+(https://github.com/textbrowser/dooble). Qt has its own licences.
