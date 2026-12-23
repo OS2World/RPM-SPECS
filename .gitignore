@@ -5,6 +5,7 @@ RPMS/
 # upstream binaries (download them, see each README)
 download/
 **/SOURCES/*.zip
+**/SOURCES/*.exe
 # local test page
 codectest.html
 __pycache__/

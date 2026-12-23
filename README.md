@@ -10,6 +10,7 @@ built packages or the upstream binaries they repackage.
 | [`Qt6`](Qt6/) | `qt6-*` | Paul Smedley's Qt 6.12.1 port, split by component |
 | [`Dooble`](Dooble/) | `dooble` | Dooble web browser, on the Qt6 packages |
 | [`AOO`](AOO/) | `openoffice` | Apache OpenOffice 4.1.16, IME test build |
+| [`Theseus`](Theseus/) | `theseus` | IBM Theseus4 memory analyzer |
 
 Each folder has its own README with the source of the upstream files and how
 to build.
