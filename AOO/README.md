@@ -2,8 +2,8 @@
 
 Packages the Apache OpenOffice 4.1.16 "IME test 2" build.
 
-Status (2026-12-23): **builds on ArcaOS 5.1.1; not installed or run.** The
-package holds all files of the source zip. Install it with `yum localinstall`,
+Status (2026-12-23): **builds on ArcaOS 5.1.1; reported working on ArcaOS
+5.1.2.** The package holds all files of the source zip. Install it with `yum localinstall`,
 which fetches dependencies such as `apr-util` and `serf` from netlabs.
 
 ## Source
