@@ -1,0 +1,34 @@
+%dir %{qt6dir}/include
+%{qt6dir}/include/QtPositioning
+%{qt6dir}/include/QtPositioningQuick
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6PosQk.prl
+%{qt6dir}/lib/Qt6Posit.prl
+%{qt6dir}/lib/Qt6PositioningQuick_dll.a
+%{qt6dir}/lib/Qt6Positioning_dll.a
+%dir %{qt6dir}/lib/cmake
+%{qt6dir}/lib/cmake/Qt6Positioning
+%{qt6dir}/lib/cmake/Qt6PositioningPrivate
+%{qt6dir}/lib/cmake/Qt6PositioningQuick
+%{qt6dir}/lib/cmake/Qt6PositioningQuickPrivate
+%dir %{qt6dir}/lib/cmake/Qt6Qml
+%dir %{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6positioningquickpluginAdditionalTargetInfo.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6positioningquickpluginConfig.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6positioningquickpluginConfigVersion.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6positioningquickpluginConfigVersionImpl.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6positioningquickpluginTargets-release.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6positioningquickpluginTargets.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6positioningquickpluginTargetsPrecheck.cmake
+%dir %{qt6dir}/metatypes
+%{qt6dir}/metatypes/qt6positioning_metatypes.json
+%{qt6dir}/metatypes/qt6positioningquick_metatypes.json
+%dir %{qt6dir}/mkspecs
+%dir %{qt6dir}/mkspecs/modules
+%{qt6dir}/mkspecs/modules/qt_lib_positioning.pri
+%{qt6dir}/mkspecs/modules/qt_lib_positioning_private.pri
+%{qt6dir}/mkspecs/modules/qt_lib_positioningquick.pri
+%{qt6dir}/mkspecs/modules/qt_lib_positioningquick_private.pri
+%dir %{qt6dir}/modules
+%{qt6dir}/modules/Positioning.json
+%{qt6dir}/modules/PositioningQuick.json

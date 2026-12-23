@@ -1,0 +1,16 @@
+%dir %{qt6dir}/include
+%{qt6dir}/include/QtCore5Compat
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6Core5Compat.prl
+%{qt6dir}/lib/Qt6Core5Compat_dll.a
+%dir %{qt6dir}/lib/cmake
+%{qt6dir}/lib/cmake/Qt6Core5Compat
+%{qt6dir}/lib/cmake/Qt6Core5CompatPrivate
+%dir %{qt6dir}/metatypes
+%{qt6dir}/metatypes/qt6core5compat_metatypes.json
+%dir %{qt6dir}/mkspecs
+%dir %{qt6dir}/mkspecs/modules
+%{qt6dir}/mkspecs/modules/qt_lib_core5compat.pri
+%{qt6dir}/mkspecs/modules/qt_lib_core5compat_private.pri
+%dir %{qt6dir}/modules
+%{qt6dir}/modules/Core5Compat.json

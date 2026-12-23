@@ -1,0 +1,19 @@
+%dir %{qt6dir}/bin
+%{qt6dir}/bin/qsb.exe
+%dir %{qt6dir}/include
+%{qt6dir}/include/QtShaderTools
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6ShaderTools.prl
+%{qt6dir}/lib/Qt6ShaderTools_dll.a
+%dir %{qt6dir}/lib/cmake
+%{qt6dir}/lib/cmake/Qt6ShaderTools
+%{qt6dir}/lib/cmake/Qt6ShaderToolsPrivate
+%{qt6dir}/lib/cmake/Qt6ShaderToolsTools
+%dir %{qt6dir}/metatypes
+%{qt6dir}/metatypes/qt6shadertools_metatypes.json
+%dir %{qt6dir}/mkspecs
+%dir %{qt6dir}/mkspecs/modules
+%{qt6dir}/mkspecs/modules/qt_lib_shadertools.pri
+%{qt6dir}/mkspecs/modules/qt_lib_shadertools_private.pri
+%dir %{qt6dir}/modules
+%{qt6dir}/modules/ShaderTools.json

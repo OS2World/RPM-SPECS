@@ -1,0 +1,4 @@
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6Shade.dll
+%dir %{qt6dir}/sbom
+%{qt6dir}/sbom/qtshadertools-6.12.1.spdx

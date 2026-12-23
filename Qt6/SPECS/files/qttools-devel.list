@@ -1,0 +1,113 @@
+%dir %{qt6dir}/include
+%{qt6dir}/include/QtDesigner
+%{qt6dir}/include/QtDesignerComponents
+%{qt6dir}/include/QtHelp
+%{qt6dir}/include/QtQDocCatch
+%{qt6dir}/include/QtQDocCatchConversions
+%{qt6dir}/include/QtQDocCatchGenerators
+%{qt6dir}/include/QtQuickShapesDesignHelpers
+%{qt6dir}/include/QtQuickVectorImageHelpers
+%{qt6dir}/include/QtTools
+%{qt6dir}/include/QtUiPlugin
+%{qt6dir}/include/QtUiTools
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6DesCo.prl
+%{qt6dir}/lib/Qt6DesignerComponents_dll.a
+%{qt6dir}/lib/Qt6Designer_dll.a
+%{qt6dir}/lib/Qt6Desnr.prl
+%{qt6dir}/lib/Qt6Help.prl
+%{qt6dir}/lib/Qt6Help_dll.a
+%{qt6dir}/lib/Qt6QuickShapesDesignHelpers_dll.a
+%{qt6dir}/lib/Qt6QuickVectorImageHelpers_dll.a
+%{qt6dir}/lib/Qt6UiTools.prl
+%{qt6dir}/lib/Qt6UiTools_dll.a
+%dir %{qt6dir}/lib/cmake
+%dir %{qt6dir}/lib/cmake/Qt6
+%{qt6dir}/lib/cmake/Qt6/QtPluginHelpers.cmake
+%{qt6dir}/lib/cmake/Qt6/QtPublicPluginHelpers.cmake
+%{qt6dir}/lib/cmake/Qt6/QtPublicPluginHelpers_v2.cmake
+%dir %{qt6dir}/lib/cmake/Qt6Designer
+%{qt6dir}/lib/cmake/Qt6Designer/Qt6DesignerAdditionalTargetInfo.cmake
+%{qt6dir}/lib/cmake/Qt6Designer/Qt6DesignerConfig.cmake
+%{qt6dir}/lib/cmake/Qt6Designer/Qt6DesignerConfigVersion.cmake
+%{qt6dir}/lib/cmake/Qt6Designer/Qt6DesignerConfigVersionImpl.cmake
+%{qt6dir}/lib/cmake/Qt6Designer/Qt6DesignerDependencies.cmake
+%{qt6dir}/lib/cmake/Qt6Designer/Qt6DesignerPlugins.cmake
+%{qt6dir}/lib/cmake/Qt6Designer/Qt6DesignerTargets-release.cmake
+%{qt6dir}/lib/cmake/Qt6Designer/Qt6DesignerTargets.cmake
+%{qt6dir}/lib/cmake/Qt6Designer/Qt6DesignerTargetsPrecheck.cmake
+%{qt6dir}/lib/cmake/Qt6Designer/Qt6DesignerVersionlessAliasTargets.cmake
+%{qt6dir}/lib/cmake/Qt6Designer/Qt6DesignerVersionlessTargets.cmake
+%{qt6dir}/lib/cmake/Qt6DesignerComponentsPrivate
+%{qt6dir}/lib/cmake/Qt6DesignerPrivate
+%dir %{qt6dir}/lib/cmake/Qt6Gui
+%{qt6dir}/lib/cmake/Qt6Gui/Qt6GuiPlugins.cmake
+%{qt6dir}/lib/cmake/Qt6GuiTools
+%{qt6dir}/lib/cmake/Qt6Help
+%{qt6dir}/lib/cmake/Qt6HelpPrivate
+%{qt6dir}/lib/cmake/Qt6Linguist
+%{qt6dir}/lib/cmake/Qt6LinguistTools
+%{qt6dir}/lib/cmake/Qt6QDocCatchConversionsPrivate
+%{qt6dir}/lib/cmake/Qt6QDocCatchGeneratorsPrivate
+%{qt6dir}/lib/cmake/Qt6QDocCatchPrivate
+%dir %{qt6dir}/lib/cmake/Qt6Qml
+%dir %{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qquickvectorimagehelperspluginAdditionalTargetInfo.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qquickvectorimagehelperspluginConfig.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qquickvectorimagehelperspluginConfigVersion.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qquickvectorimagehelperspluginConfigVersionImpl.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qquickvectorimagehelperspluginTargets-release.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qquickvectorimagehelperspluginTargets.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qquickvectorimagehelperspluginTargetsPrecheck.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickshapesdesignhelperspluginAdditionalTargetInfo.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickshapesdesignhelperspluginConfig.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickshapesdesignhelperspluginConfigVersion.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickshapesdesignhelperspluginConfigVersionImpl.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickshapesdesignhelperspluginTargets-release.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickshapesdesignhelperspluginTargets.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickshapesdesignhelperspluginTargetsPrecheck.cmake
+%{qt6dir}/lib/cmake/Qt6QuickShapesDesignHelpers
+%{qt6dir}/lib/cmake/Qt6QuickShapesDesignHelpersPrivate
+%{qt6dir}/lib/cmake/Qt6QuickVectorImageHelpers
+%{qt6dir}/lib/cmake/Qt6QuickVectorImageHelpersPrivate
+%{qt6dir}/lib/cmake/Qt6UiPlugin
+%{qt6dir}/lib/cmake/Qt6UiTools
+%{qt6dir}/lib/cmake/Qt6UiToolsPrivate
+%dir %{qt6dir}/metatypes
+%{qt6dir}/metatypes/qt6designer_metatypes.json
+%{qt6dir}/metatypes/qt6designercomponentsprivate_metatypes.json
+%{qt6dir}/metatypes/qt6help_metatypes.json
+%{qt6dir}/metatypes/qt6quickshapesdesignhelpers_metatypes.json
+%{qt6dir}/metatypes/qt6quickvectorimagehelpers_metatypes.json
+%{qt6dir}/metatypes/qt6uitools_metatypes.json
+%dir %{qt6dir}/mkspecs
+%dir %{qt6dir}/mkspecs/modules
+%{qt6dir}/mkspecs/modules/qt_lib_designer.pri
+%{qt6dir}/mkspecs/modules/qt_lib_designer_private.pri
+%{qt6dir}/mkspecs/modules/qt_lib_designercomponents_private.pri
+%{qt6dir}/mkspecs/modules/qt_lib_help.pri
+%{qt6dir}/mkspecs/modules/qt_lib_help_private.pri
+%{qt6dir}/mkspecs/modules/qt_lib_linguist.pri
+%{qt6dir}/mkspecs/modules/qt_lib_qdoccatch_private.pri
+%{qt6dir}/mkspecs/modules/qt_lib_qdoccatchconversions_private.pri
+%{qt6dir}/mkspecs/modules/qt_lib_qdoccatchgenerators_private.pri
+%{qt6dir}/mkspecs/modules/qt_lib_quickshapesdesignhelpers.pri
+%{qt6dir}/mkspecs/modules/qt_lib_quickshapesdesignhelpers_private.pri
+%{qt6dir}/mkspecs/modules/qt_lib_quickvectorimagehelpers.pri
+%{qt6dir}/mkspecs/modules/qt_lib_quickvectorimagehelpers_private.pri
+%{qt6dir}/mkspecs/modules/qt_lib_uiplugin.pri
+%{qt6dir}/mkspecs/modules/qt_lib_uitools.pri
+%{qt6dir}/mkspecs/modules/qt_lib_uitools_private.pri
+%dir %{qt6dir}/modules
+%{qt6dir}/modules/Designer.json
+%{qt6dir}/modules/DesignerComponentsPrivate.json
+%{qt6dir}/modules/Help.json
+%{qt6dir}/modules/Linguist.json
+%{qt6dir}/modules/QDocCatchConversionsPrivate.json
+%{qt6dir}/modules/QDocCatchGeneratorsPrivate.json
+%{qt6dir}/modules/QDocCatchPrivate.json
+%{qt6dir}/modules/QuickShapesDesignHelpers.json
+%{qt6dir}/modules/QuickVectorImageHelpers.json
+%{qt6dir}/modules/UiPlugin.json
+%{qt6dir}/modules/UiTools.json
+%{qt6dir}/phrasebooks

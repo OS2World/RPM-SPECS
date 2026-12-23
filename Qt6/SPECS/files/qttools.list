@@ -1,0 +1,33 @@
+%dir %{qt6dir}/bin
+%{qt6dir}/bin/assistant.exe
+%{qt6dir}/bin/designer.exe
+%{qt6dir}/bin/lcheck.exe
+%{qt6dir}/bin/lconvert.exe
+%{qt6dir}/bin/linguist.exe
+%{qt6dir}/bin/lrelease-pro.exe
+%{qt6dir}/bin/lrelease.exe
+%{qt6dir}/bin/ltext2id.exe
+%{qt6dir}/bin/lupdate-pro.exe
+%{qt6dir}/bin/lupdate.exe
+%{qt6dir}/bin/pixeltool.exe
+%{qt6dir}/bin/qdbus.exe
+%{qt6dir}/bin/qdbusviewer.exe
+%{qt6dir}/bin/qdistancefieldgenerator.exe
+%{qt6dir}/bin/qhelpgenerator.exe
+%{qt6dir}/bin/qtattributionsscanner.exe
+%{qt6dir}/bin/qtdiag.exe
+%{qt6dir}/bin/qtdiag6.exe
+%{qt6dir}/bin/qtplugininfo.exe
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6DesCo.dll
+%{qt6dir}/lib/Qt6Desnr.dll
+%{qt6dir}/lib/Qt6Help.dll
+%{qt6dir}/lib/Qt6UiToo.dll
+%dir %{qt6dir}/plugins
+%dir %{qt6dir}/plugins/designer
+%{qt6dir}/plugins/designer/containe.dll
+%{qt6dir}/plugins/designer/customwi.dll
+%{qt6dir}/plugins/designer/qquickwi.dll
+%{qt6dir}/plugins/designer/taskmenu.dll
+%dir %{qt6dir}/sbom
+%{qt6dir}/sbom/qttools-6.12.1.spdx

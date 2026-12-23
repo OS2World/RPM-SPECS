@@ -1,0 +1,10 @@
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6WebCh.dll
+%{qt6dir}/lib/WebChann.dll
+%dir %{qt6dir}/qml
+%{qt6dir}/qml/QtWebChannel
+%dir %{qt6dir}/sbom
+%{qt6dir}/sbom/qtwebchannel-6.12.1.spdx
+%dir %{qt6dir}/share
+%dir %{qt6dir}/share/qt6
+%{qt6dir}/share/qt6/webchannel

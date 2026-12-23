@@ -1,0 +1,34 @@
+%dir %{qt6dir}/include
+%{qt6dir}/include/QtWebChannel
+%{qt6dir}/include/QtWebChannelQuick
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6WebChannel.prl
+%{qt6dir}/lib/Qt6WebChannelQuick_dll.a
+%{qt6dir}/lib/Qt6WebChannel_dll.a
+%{qt6dir}/lib/WebChann.prl
+%dir %{qt6dir}/lib/cmake
+%dir %{qt6dir}/lib/cmake/Qt6Qml
+%dir %{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6WebChannelQuickpluginAdditionalTargetInfo.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6WebChannelQuickpluginConfig.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6WebChannelQuickpluginConfigVersion.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6WebChannelQuickpluginConfigVersionImpl.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6WebChannelQuickpluginTargets-release.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6WebChannelQuickpluginTargets.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6WebChannelQuickpluginTargetsPrecheck.cmake
+%{qt6dir}/lib/cmake/Qt6WebChannel
+%{qt6dir}/lib/cmake/Qt6WebChannelPrivate
+%{qt6dir}/lib/cmake/Qt6WebChannelQuick
+%{qt6dir}/lib/cmake/Qt6WebChannelQuickPrivate
+%dir %{qt6dir}/metatypes
+%{qt6dir}/metatypes/qt6webchannel_metatypes.json
+%{qt6dir}/metatypes/qt6webchannelquick_metatypes.json
+%dir %{qt6dir}/mkspecs
+%dir %{qt6dir}/mkspecs/modules
+%{qt6dir}/mkspecs/modules/qt_lib_webchannel.pri
+%{qt6dir}/mkspecs/modules/qt_lib_webchannel_private.pri
+%{qt6dir}/mkspecs/modules/qt_lib_webchannelquick.pri
+%{qt6dir}/mkspecs/modules/qt_lib_webchannelquick_private.pri
+%dir %{qt6dir}/modules
+%{qt6dir}/modules/WebChannel.json
+%{qt6dir}/modules/WebChannelQuick.json

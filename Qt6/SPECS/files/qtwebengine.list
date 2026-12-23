@@ -1,0 +1,19 @@
+%dir %{qt6dir}/bin
+%{qt6dir}/bin/QtWebEngineProcess.exe
+%{qt6dir}/bin/qwebengine_convert_dict.exe
+%{qt6dir}/bin/webenginedriver.exe
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6WebEQ.dll
+%{qt6dir}/lib/Qt6WebEW.dll
+%{qt6dir}/lib/Qt6WebEn.dll
+%{qt6dir}/lib/Qt6WebQD.dll
+%dir %{qt6dir}/plugins
+%dir %{qt6dir}/plugins/designer
+%{qt6dir}/plugins/designer/qwebengi.dll
+%dir %{qt6dir}/qml
+%{qt6dir}/qml/QtWebEngine
+%{qt6dir}/resources
+%dir %{qt6dir}/sbom
+%{qt6dir}/sbom/qtwebengine-6.140.1.spdx
+%dir %{qt6dir}/translations
+%{qt6dir}/translations/qtwebengine_locales

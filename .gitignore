@@ -1,0 +1,10 @@
+# built packages and logs
+RPMS/
+*.rpm
+*.log
+# upstream binaries (download them, see each README)
+download/
+**/SOURCES/*.zip
+# local test page
+codectest.html
+__pycache__/

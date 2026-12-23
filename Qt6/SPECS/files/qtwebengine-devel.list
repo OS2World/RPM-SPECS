@@ -1,0 +1,65 @@
+%dir %{qt6dir}/include
+%{qt6dir}/include/QtWebEngineCore
+%{qt6dir}/include/QtWebEngineQuick
+%{qt6dir}/include/QtWebEngineWidgets
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6WebEQ.prl
+%{qt6dir}/lib/Qt6WebEW.prl
+%{qt6dir}/lib/Qt6WebEngineCore.prl
+%{qt6dir}/lib/Qt6WebEngineCore_dll.a
+%{qt6dir}/lib/Qt6WebEngineQuickDelegatesQml_dll.a
+%{qt6dir}/lib/Qt6WebEngineQuick_dll.a
+%{qt6dir}/lib/Qt6WebEngineWidgets_dll.a
+%{qt6dir}/lib/Qt6WebQD.prl
+%dir %{qt6dir}/lib/cmake
+%dir %{qt6dir}/lib/cmake/Qt6Designer
+%{qt6dir}/lib/cmake/Qt6Designer/Qt6QWebEngineViewPluginAdditionalTargetInfo.cmake
+%{qt6dir}/lib/cmake/Qt6Designer/Qt6QWebEngineViewPluginConfig.cmake
+%{qt6dir}/lib/cmake/Qt6Designer/Qt6QWebEngineViewPluginConfigVersion.cmake
+%{qt6dir}/lib/cmake/Qt6Designer/Qt6QWebEngineViewPluginConfigVersionImpl.cmake
+%{qt6dir}/lib/cmake/Qt6Designer/Qt6QWebEngineViewPluginTargets-release.cmake
+%{qt6dir}/lib/cmake/Qt6Designer/Qt6QWebEngineViewPluginTargets.cmake
+%{qt6dir}/lib/cmake/Qt6Designer/Qt6QWebEngineViewPluginTargetsPrecheck.cmake
+%dir %{qt6dir}/lib/cmake/Qt6Qml
+%dir %{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtwebenginequickdelegatespluginAdditionalTargetInfo.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtwebenginequickdelegatespluginConfig.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtwebenginequickdelegatespluginConfigVersion.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtwebenginequickdelegatespluginConfigVersionImpl.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtwebenginequickdelegatespluginTargets-release.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtwebenginequickdelegatespluginTargets.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtwebenginequickdelegatespluginTargetsPrecheck.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtwebenginequickpluginAdditionalTargetInfo.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtwebenginequickpluginConfig.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtwebenginequickpluginConfigVersion.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtwebenginequickpluginConfigVersionImpl.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtwebenginequickpluginTargets-release.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtwebenginequickpluginTargets.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtwebenginequickpluginTargetsPrecheck.cmake
+%{qt6dir}/lib/cmake/Qt6WebEngineCore
+%{qt6dir}/lib/cmake/Qt6WebEngineCorePrivate
+%{qt6dir}/lib/cmake/Qt6WebEngineCoreTools
+%{qt6dir}/lib/cmake/Qt6WebEngineQuick
+%{qt6dir}/lib/cmake/Qt6WebEngineQuickDelegatesQml
+%{qt6dir}/lib/cmake/Qt6WebEngineQuickPrivate
+%{qt6dir}/lib/cmake/Qt6WebEngineWidgets
+%{qt6dir}/lib/cmake/Qt6WebEngineWidgetsPrivate
+%dir %{qt6dir}/metatypes
+%{qt6dir}/metatypes/qt6webenginecore_metatypes.json
+%{qt6dir}/metatypes/qt6webenginequick_metatypes.json
+%{qt6dir}/metatypes/qt6webenginequickdelegatesqml_metatypes.json
+%{qt6dir}/metatypes/qt6webenginewidgets_metatypes.json
+%dir %{qt6dir}/mkspecs
+%dir %{qt6dir}/mkspecs/modules
+%{qt6dir}/mkspecs/modules/qt_lib_webenginecore.pri
+%{qt6dir}/mkspecs/modules/qt_lib_webenginecore_private.pri
+%{qt6dir}/mkspecs/modules/qt_lib_webenginequick.pri
+%{qt6dir}/mkspecs/modules/qt_lib_webenginequick_private.pri
+%{qt6dir}/mkspecs/modules/qt_lib_webenginequickdelegatesqml.pri
+%{qt6dir}/mkspecs/modules/qt_lib_webenginewidgets.pri
+%{qt6dir}/mkspecs/modules/qt_lib_webenginewidgets_private.pri
+%dir %{qt6dir}/modules
+%{qt6dir}/modules/WebEngineCore.json
+%{qt6dir}/modules/WebEngineQuick.json
+%{qt6dir}/modules/WebEngineQuickDelegatesQml.json
+%{qt6dir}/modules/WebEngineWidgets.json

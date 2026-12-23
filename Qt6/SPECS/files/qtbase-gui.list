@@ -1,0 +1,12 @@
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6Gui.dll
+%{qt6dir}/lib/Qt6Print.dll
+%{qt6dir}/lib/Qt6Widge.dll
+%dir %{qt6dir}/plugins
+%{qt6dir}/plugins/generic
+%dir %{qt6dir}/plugins/imageformats
+%{qt6dir}/plugins/imageformats/qgif.dll
+%{qt6dir}/plugins/imageformats/qico.dll
+%{qt6dir}/plugins/imageformats/qjpeg.dll
+%{qt6dir}/plugins/platforms
+%{qt6dir}/plugins/printsupport

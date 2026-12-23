@@ -1,0 +1,68 @@
+%dir %{qt6dir}/include
+%{qt6dir}/include/QtFFmpegMediaPluginImpl
+%{qt6dir}/include/QtMultimedia
+%{qt6dir}/include/QtMultimediaQuick
+%{qt6dir}/include/QtMultimediaTestLib
+%{qt6dir}/include/QtMultimediaWidgets
+%{qt6dir}/include/QtSpatialAudio
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6BundledResonanceAudio.a
+%{qt6dir}/lib/Qt6FFmpegMediaPluginImpl.a
+%{qt6dir}/lib/Qt6FFmpegMediaPluginImpl.prl
+%{qt6dir}/lib/Qt6MMQck.prl
+%{qt6dir}/lib/Qt6MMWid.prl
+%{qt6dir}/lib/Qt6MultimediaQuick_dll.a
+%{qt6dir}/lib/Qt6MultimediaTestLib.a
+%{qt6dir}/lib/Qt6MultimediaTestLib.prl
+%{qt6dir}/lib/Qt6MultimediaWidgets_dll.a
+%{qt6dir}/lib/Qt6Multimedia_dll.a
+%{qt6dir}/lib/Qt6Multm.prl
+%{qt6dir}/lib/Qt6SpatialAudio.prl
+%{qt6dir}/lib/Qt6SpatialAudio_dll.a
+%dir %{qt6dir}/lib/cmake
+%{qt6dir}/lib/cmake/Qt6BundledResonanceAudio
+%{qt6dir}/lib/cmake/Qt6FFmpegMediaPluginImplPrivate
+%{qt6dir}/lib/cmake/Qt6Multimedia
+%{qt6dir}/lib/cmake/Qt6MultimediaPrivate
+%{qt6dir}/lib/cmake/Qt6MultimediaQuick
+%{qt6dir}/lib/cmake/Qt6MultimediaQuickPrivate
+%{qt6dir}/lib/cmake/Qt6MultimediaTestLibPrivate
+%{qt6dir}/lib/cmake/Qt6MultimediaWidgets
+%{qt6dir}/lib/cmake/Qt6MultimediaWidgetsPrivate
+%dir %{qt6dir}/lib/cmake/Qt6Qml
+%dir %{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6quickmultimediapluginAdditionalTargetInfo.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6quickmultimediapluginConfig.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6quickmultimediapluginConfigVersion.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6quickmultimediapluginConfigVersionImpl.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6quickmultimediapluginTargets-release.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6quickmultimediapluginTargets.cmake
+%{qt6dir}/lib/cmake/Qt6Qml/QmlPlugins/Qt6quickmultimediapluginTargetsPrecheck.cmake
+%{qt6dir}/lib/cmake/Qt6SpatialAudio
+%{qt6dir}/lib/cmake/Qt6SpatialAudioPrivate
+%dir %{qt6dir}/metatypes
+%{qt6dir}/metatypes/qt6ffmpegmediapluginimplprivate_metatypes.json
+%{qt6dir}/metatypes/qt6multimedia_metatypes.json
+%{qt6dir}/metatypes/qt6multimediaquick_metatypes.json
+%{qt6dir}/metatypes/qt6multimediatestlibprivate_metatypes.json
+%{qt6dir}/metatypes/qt6multimediawidgets_metatypes.json
+%{qt6dir}/metatypes/qt6spatialaudio_metatypes.json
+%dir %{qt6dir}/mkspecs
+%dir %{qt6dir}/mkspecs/modules
+%{qt6dir}/mkspecs/modules/qt_lib_ffmpegmediapluginimpl_private.pri
+%{qt6dir}/mkspecs/modules/qt_lib_multimedia.pri
+%{qt6dir}/mkspecs/modules/qt_lib_multimedia_private.pri
+%{qt6dir}/mkspecs/modules/qt_lib_multimediaquick.pri
+%{qt6dir}/mkspecs/modules/qt_lib_multimediaquick_private.pri
+%{qt6dir}/mkspecs/modules/qt_lib_multimediatestlibprivate_private.pri
+%{qt6dir}/mkspecs/modules/qt_lib_multimediawidgets.pri
+%{qt6dir}/mkspecs/modules/qt_lib_multimediawidgets_private.pri
+%{qt6dir}/mkspecs/modules/qt_lib_spatialaudio.pri
+%{qt6dir}/mkspecs/modules/qt_lib_spatialaudio_private.pri
+%dir %{qt6dir}/modules
+%{qt6dir}/modules/FFmpegMediaPluginImplPrivate.json
+%{qt6dir}/modules/Multimedia.json
+%{qt6dir}/modules/MultimediaQuick.json
+%{qt6dir}/modules/MultimediaTestLibPrivate.json
+%{qt6dir}/modules/MultimediaWidgets.json
+%{qt6dir}/modules/SpatialAudio.json

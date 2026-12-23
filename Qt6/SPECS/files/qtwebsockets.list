@@ -1,0 +1,6 @@
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6WebSo.dll
+%dir %{qt6dir}/qml
+%{qt6dir}/qml/QtWebSockets
+%dir %{qt6dir}/sbom
+%{qt6dir}/sbom/qtwebsockets-6.12.1.spdx

@@ -1,0 +1,6 @@
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6Core5.dll
+%dir %{qt6dir}/qml
+%{qt6dir}/qml/Qt5Compat
+%dir %{qt6dir}/sbom
+%{qt6dir}/sbom/qt5compat-6.12.1.spdx

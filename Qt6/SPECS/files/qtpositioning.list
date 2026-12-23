@@ -1,0 +1,9 @@
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6PosQk.dll
+%{qt6dir}/lib/Qt6Posit.dll
+%dir %{qt6dir}/plugins
+%{qt6dir}/plugins/position
+%dir %{qt6dir}/qml
+%{qt6dir}/qml/QtPositioning
+%dir %{qt6dir}/sbom
+%{qt6dir}/sbom/qtpositioning-6.12.1.spdx

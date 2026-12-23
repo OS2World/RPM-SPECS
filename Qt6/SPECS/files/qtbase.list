@@ -1,0 +1,19 @@
+%dir %{qt6dir}
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6Concu.dll
+%{qt6dir}/lib/Qt6Core.dll
+%{qt6dir}/lib/Qt6DBus.dll
+%{qt6dir}/lib/Qt6Netwo.dll
+%{qt6dir}/lib/Qt6Sql.dll
+%{qt6dir}/lib/Qt6Test.dll
+%{qt6dir}/lib/Qt6Xml.dll
+%dir %{qt6dir}/plugins
+%{qt6dir}/plugins/networkinformation
+%{qt6dir}/plugins/sqldrivers
+%{qt6dir}/plugins/tls
+%dir %{qt6dir}/sbom
+%{qt6dir}/sbom/qtbase-6.12.1.spdx
+%dir %{qt6dir}/share
+%dir %{qt6dir}/share/qt6
+%{qt6dir}/share/qt6/json_schema
+%{qt6dir}/share/qt6/wayland

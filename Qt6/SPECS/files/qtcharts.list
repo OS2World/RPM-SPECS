@@ -1,0 +1,7 @@
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6Chrts.dll
+%{qt6dir}/lib/Qt6ChtQm.dll
+%dir %{qt6dir}/qml
+%{qt6dir}/qml/QtCharts
+%dir %{qt6dir}/sbom
+%{qt6dir}/sbom/qtcharts-6.12.1.spdx

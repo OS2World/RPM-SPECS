@@ -1,0 +1,4 @@
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6NetAu.dll
+%dir %{qt6dir}/sbom
+%{qt6dir}/sbom/qtnetworkauth-6.12.1.spdx

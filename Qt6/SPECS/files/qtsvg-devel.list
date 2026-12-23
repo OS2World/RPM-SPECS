@@ -1,0 +1,38 @@
+%dir %{qt6dir}/include
+%{qt6dir}/include/QtSvg
+%{qt6dir}/include/QtSvgWidgets
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6Svg.prl
+%{qt6dir}/lib/Qt6SvgWidgets.prl
+%{qt6dir}/lib/Qt6SvgWidgets_dll.a
+%{qt6dir}/lib/Qt6Svg_dll.a
+%dir %{qt6dir}/lib/cmake
+%dir %{qt6dir}/lib/cmake/Qt6Gui
+%{qt6dir}/lib/cmake/Qt6Gui/Qt6QSvgIconPluginAdditionalTargetInfo.cmake
+%{qt6dir}/lib/cmake/Qt6Gui/Qt6QSvgIconPluginConfig.cmake
+%{qt6dir}/lib/cmake/Qt6Gui/Qt6QSvgIconPluginConfigVersion.cmake
+%{qt6dir}/lib/cmake/Qt6Gui/Qt6QSvgIconPluginConfigVersionImpl.cmake
+%{qt6dir}/lib/cmake/Qt6Gui/Qt6QSvgIconPluginTargets-release.cmake
+%{qt6dir}/lib/cmake/Qt6Gui/Qt6QSvgIconPluginTargets.cmake
+%{qt6dir}/lib/cmake/Qt6Gui/Qt6QSvgIconPluginTargetsPrecheck.cmake
+%{qt6dir}/lib/cmake/Qt6Gui/Qt6QSvgPluginAdditionalTargetInfo.cmake
+%{qt6dir}/lib/cmake/Qt6Gui/Qt6QSvgPluginConfig.cmake
+%{qt6dir}/lib/cmake/Qt6Gui/Qt6QSvgPluginConfigVersion.cmake
+%{qt6dir}/lib/cmake/Qt6Gui/Qt6QSvgPluginConfigVersionImpl.cmake
+%{qt6dir}/lib/cmake/Qt6Gui/Qt6QSvgPluginTargets-release.cmake
+%{qt6dir}/lib/cmake/Qt6Gui/Qt6QSvgPluginTargets.cmake
+%{qt6dir}/lib/cmake/Qt6Gui/Qt6QSvgPluginTargetsPrecheck.cmake
+%{qt6dir}/lib/cmake/Qt6Svg
+%{qt6dir}/lib/cmake/Qt6SvgPrivate
+%{qt6dir}/lib/cmake/Qt6SvgWidgets
+%dir %{qt6dir}/metatypes
+%{qt6dir}/metatypes/qt6svg_metatypes.json
+%{qt6dir}/metatypes/qt6svgwidgets_metatypes.json
+%dir %{qt6dir}/mkspecs
+%dir %{qt6dir}/mkspecs/modules
+%{qt6dir}/mkspecs/modules/qt_lib_svg.pri
+%{qt6dir}/mkspecs/modules/qt_lib_svg_private.pri
+%{qt6dir}/mkspecs/modules/qt_lib_svgwidgets.pri
+%dir %{qt6dir}/modules
+%{qt6dir}/modules/Svg.json
+%{qt6dir}/modules/SvgWidgets.json

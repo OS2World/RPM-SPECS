@@ -1,0 +1,9 @@
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6Svg.dll
+%{qt6dir}/lib/Qt6SvgWi.dll
+%dir %{qt6dir}/plugins
+%{qt6dir}/plugins/iconengines
+%dir %{qt6dir}/plugins/imageformats
+%{qt6dir}/plugins/imageformats/qsvg.dll
+%dir %{qt6dir}/sbom
+%{qt6dir}/sbom/qtsvg-6.12.1.spdx

@@ -1,0 +1,11 @@
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6MMQck.dll
+%{qt6dir}/lib/Qt6MMWid.dll
+%{qt6dir}/lib/Qt6Multm.dll
+%{qt6dir}/lib/Qt6Spati.dll
+%dir %{qt6dir}/plugins
+%{qt6dir}/plugins/multimedia
+%dir %{qt6dir}/qml
+%{qt6dir}/qml/QtMultimedia
+%dir %{qt6dir}/sbom
+%{qt6dir}/sbom/qtmultimedia-6.12.1.spdx

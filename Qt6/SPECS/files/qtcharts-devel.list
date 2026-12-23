@@ -1,0 +1,25 @@
+%dir %{qt6dir}/include
+%{qt6dir}/include/QtCharts
+%{qt6dir}/include/QtChartsQml
+%dir %{qt6dir}/lib
+%{qt6dir}/lib/Qt6ChartsQml_dll.a
+%{qt6dir}/lib/Qt6Charts_dll.a
+%{qt6dir}/lib/Qt6Chrts.prl
+%{qt6dir}/lib/Qt6ChtQm.prl
+%dir %{qt6dir}/lib/cmake
+%{qt6dir}/lib/cmake/Qt6Charts
+%{qt6dir}/lib/cmake/Qt6ChartsPrivate
+%{qt6dir}/lib/cmake/Qt6ChartsQml
+%{qt6dir}/lib/cmake/Qt6ChartsQmlPrivate
+%dir %{qt6dir}/metatypes
+%{qt6dir}/metatypes/qt6charts_metatypes.json
+%{qt6dir}/metatypes/qt6chartsqml_metatypes.json
+%dir %{qt6dir}/mkspecs
+%dir %{qt6dir}/mkspecs/modules
+%{qt6dir}/mkspecs/modules/qt_lib_charts.pri
+%{qt6dir}/mkspecs/modules/qt_lib_charts_private.pri
+%{qt6dir}/mkspecs/modules/qt_lib_chartsqml.pri
+%{qt6dir}/mkspecs/modules/qt_lib_chartsqml_private.pri
+%dir %{qt6dir}/modules
+%{qt6dir}/modules/Charts.json
+%{qt6dir}/modules/ChartsQml.json
