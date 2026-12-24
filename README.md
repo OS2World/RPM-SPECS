@@ -11,6 +11,7 @@ built packages or the upstream binaries they repackage.
 | [`Dooble`](Dooble/) | `dooble` | Dooble web browser, on the Qt6 packages |
 | [`AOO`](AOO/) | `openoffice` | Apache OpenOffice 4.1.16, IME test build |
 | [`Theseus`](Theseus/) | `theseus` | IBM Theseus4 memory analyzer |
+| [`VLC`](VLC/) | `vlc` | VLC media player 3.0.23, Qt 5 interface |
 
 Each folder has its own README with the source of the upstream files and how
 to build.
