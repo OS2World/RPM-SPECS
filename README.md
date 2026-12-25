@@ -14,6 +14,7 @@ built packages or the upstream binaries they repackage.
 | [`VLC`](VLC/) | `vlc` | VLC media player 3.0.23, Qt 5 interface |
 | [`DiUnpack`](DiUnpack/) | `diunpack` | IBM disk image unpacker |
 | [`FT`](FT/) | `ft` | File Type Modifier REXX script |
+| [`AssoEdit`](AssoEdit/) | `AssoEdit` | Workplace Shell association editor |
 
 Each folder has its own README with the source of the upstream files and how
 to build.
