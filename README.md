@@ -12,6 +12,8 @@ built packages or the upstream binaries they repackage.
 | [`AOO`](AOO/) | `openoffice` | Apache OpenOffice 4.1.16, IME test build |
 | [`Theseus`](Theseus/) | `theseus` | IBM Theseus4 memory analyzer |
 | [`VLC`](VLC/) | `vlc` | VLC media player 3.0.23, Qt 5 interface |
+| [`DiUnpack`](DiUnpack/) | `diunpack` | IBM disk image unpacker |
+| [`FT`](FT/) | `ft` | File Type Modifier REXX script |
 
 Each folder has its own README with the source of the upstream files and how
 to build.
