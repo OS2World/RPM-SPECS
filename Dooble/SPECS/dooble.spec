@@ -6,14 +6,14 @@
 %global __strip /@unixroot/usr/bin/true.exe
 
 Name:           dooble
-Version:        2026.10.17
-Release:        5%{?dist}
+Version:        2026.12.25
+Release:        1%{?dist}
 Summary:        Dooble web browser
 License:        BSD
 Group:          Applications/Internet
 Vendor:         OS2World
 URL:            https://github.com/textbrowser/dooble
-Source0:        Dooble_qt6.8.zip
+Source0:        dooble-2026-12-25-Qt6_12.zip
 Source1:        LICENSE
 Source2:        README-os2.txt
 Source3:        CHANGES-os2.txt
@@ -21,16 +21,15 @@ Source3:        CHANGES-os2.txt
 Source4:        dooble.res
 AutoReqProv:    no
 
-# Built against Qt 6.8.5; every Qt symbol it imports exists in 6.12.1.
+# Built against Qt 6.12.
 Requires:       qt6-qtbase%{?_isa} >= 6.12.1
 Requires:       qt6-qtbase-gui%{?_isa} >= 6.12.1
 Requires:       qt6-qtdeclarative%{?_isa} >= 6.12.1
 Requires:       qt6-qtcharts%{?_isa} >= 6.12.1
 Requires:       qt6-qtwebengine%{?_isa} >= 6.12.1
+Requires:       %{_libdir}/gcc1.dll
 Requires:       %{_libdir}/libcn0.dll
 Requires:       %{_libdir}/libcx0.dll
-Requires:       %{_libdir}/ssp0.dll
-Requires:       %{_libdir}/stdcpp6.dll
 
 %description
 Dooble is a web browser built on Qt WebEngine. It needs the Qt 6 lib
@@ -44,14 +43,14 @@ cp %{SOURCE1} %{SOURCE2} %{SOURCE3} %{SOURCE4} .
 # replace the icon (the only resource in the exe) with the transparent one
 # rc.exe needs its message file, and DPATH is unset in some sessions
 cp %{os2_boot_drive}/OS2/RCPP.ERR .
-%{os2_boot_drive}/OS2/rc.exe dooble.res Dooble.exe
+%{os2_boot_drive}/OS2/rc.exe dooble.res dooble.exe
 
 %install
 rm -rf %{buildroot}
 mkdir -p %{buildroot}%{_bindir}
 # lowercase, as in the earlier dooble RPM: with a case-only rename, an upgrade
 # removes the "old" file, which on OS/2 is the new one.
-cp Dooble.exe %{buildroot}%{_bindir}/dooble.exe
+cp dooble.exe %{buildroot}%{_bindir}/dooble.exe
 mkdir -p %{buildroot}%{_datadir}/doc/%{name}
 cp README-os2.txt CHANGES-os2.txt %{buildroot}%{_datadir}/doc/%{name}/
 
@@ -85,6 +84,9 @@ fi
 %{_datadir}/doc/%{name}
 
 %changelog
+* Sat Dec 26 2026 Martin Iturbide <martiniturbide@gmail.com> 2026.12.25-1
+- Dooble 2026.12.25, built against Qt 6.12.
+
 * Wed Dec 23 2026 Martin Iturbide <martiniturbide@gmail.com> 2026.10.17-5
 - Transparent program icon; CHANGES file and web page objects in the folder.
 

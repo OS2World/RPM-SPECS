@@ -1,6 +1,9 @@
 Dooble for OS/2 and ArcaOS - package changes
 ============================================
 
+2026.12.25-1 (2026-12-26)
+- Dooble 2026.12.25, built against Qt 6.12.
+
 2026.10.17-5 (2026-12-23)
 - Transparent program icon.
 - Shortcuts to the OS2World forum topic, the Dooble web page and Qt 6 on

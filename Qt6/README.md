@@ -6,6 +6,8 @@ the Qt5 RPMs. Nothing is compiled.
 Release 0.6 (2026-12-26). Packages:
 https://github.com/OS2World/RPM-SPECS/releases/tag/qt6-6.12.1-0.6.20261227
 
+Installed on the ArcaOS 5.1.1 Dev VM (2026-12-26); Dooble 2026.12.25 runs on it.
+
 ## Sources
 
 Both are saved in `download\`.

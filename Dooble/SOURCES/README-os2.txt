@@ -1,4 +1,4 @@
-Dooble 2026.10.17 for OS/2 and ArcaOS
+Dooble 2026.12.25 for OS/2 and ArcaOS
 =====================================
 
 Dooble is a web browser built on Qt WebEngine.
@@ -17,10 +17,10 @@ with SYS1804 ... QT6CORE.
 
 Known issues
 ------------
-- YouTube video does not play.
-- Some buttons on YouTube have no icon.
+- In the 2026.10.17 build, YouTube video did not play and some buttons had
+  no icon. This build has not been checked for that.
 
 Packaging
 ---------
-RPM package by OS2World. The program was built against Qt 6.8.5.
+RPM package by OS2World. The program was built against Qt 6.12.
 Licence: BSD 3-clause style, see the LICENSE shortcut.

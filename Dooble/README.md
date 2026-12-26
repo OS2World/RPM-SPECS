@@ -2,29 +2,29 @@
 
 Packages a prebuilt `Dooble.exe` on top of the Qt6 RPMs in `..\Qt6`.
 
-Status (2026-12-23): **release 5 is built.** Release 1 was run on ArcaOS 5.1.2:
-Dooble opens its window and loads web pages (OS2World, YouTube). YouTube video
-playback fails ("Something went wrong") and some YouTube button icons are blank;
-cause not investigated.
+Status (2026-12-26): **2026.12.25-1.** Installed over dooble 2022.10.15 on the
+ArcaOS 5.1.1 Dev VM with Qt6 release 0.6; it starts, renders a local page and runs
+JavaScript. Web sites and YouTube not checked. Download:
+https://github.com/OS2World/RPM-SPECS/releases/tag/dooble-2026.12.25-1
 
-Upgrading from release 1 to a later one would delete the program (case-only rename on a
+Upgrading from 2026.10.17 release 1 would delete the program (case-only rename on a
 case-insensitive file system): `rpm -e dooble` first.
 
 ## Source
 
-- Forum attachment: https://forum.os2world.com/index.php?action=dlattach;attach=23037
-- `SOURCES\Dooble_qt6.8.zip` (1,925,820 bytes), SHA-256
-  `0dfaf908a28c0a15a65f809be39d8f3bf0a6fa9fd2ca4b8bb08276dfff043fa4`
-- Holds only `Dooble.exe`, version 2026.10.17
+- Forum attachment: https://forum.os2world.com/index.php?action=dlattach;attach=23723
+- `SOURCES\dooble-2026-12-25-Qt6_12.zip` (2,976,967 bytes), SHA-256
+  `f8f379cd9d88f2fee1657f10c47121f704037896f5b6349bcc9aa7d5c356074f`
+- Holds `dooble.exe` (2026.12.25, built against Qt 6.12), an icon and a PNG
 - `SOURCES\LICENSE`: copied from https://github.com/textbrowser/dooble
 
 ## Build
 
     D:\Projects\RPM\Dooble\build_rpm.cmd
 
-Output: `RPMS\pentium4\dooble-2026.10.17-5.oc00.pentium4.rpm`
+Output: `RPMS\pentium4\dooble-2026.12.25-1.oc00.pentium4.rpm`
 
-The build takes `Dooble.exe` from `SOURCES\Dooble_qt6.8.zip`, which is not in
+The build takes `Dooble.exe` from the zip above, which is not in
 the git repository: download it from the forum link above into `SOURCES\`.
 
 When testing over ssh, set `COMSPEC`: without it `wps-object` fails to save its
@@ -41,12 +41,6 @@ list and removes the last object it created.
   (`python tools\png2ico.py SOURCES\dooble.png SOURCES\dooble.ico SOURCES\dooble.res`) and bound
   into the exe with `rc.exe` during the build
 
-## Qt version
-
-The program was built against Qt 6.8.5 and imports Qt functions by name. All of
-the roughly 2,000 it uses exist in the 6.12.1 DLLs. That shows it should load;
-it does not show it behaves correctly.
-
 ## To test
 
 - Start it with the Qt6 `lib` directory on `LIBPATH`.
@@ -55,4 +49,4 @@ it does not show it behaves correctly.
 
 ## Before publishing the packages
 
-- Ask who built this `Dooble.exe` and from which source, and credit them.
+- Ask who built this `dooble.exe` and from which source, and credit them.
