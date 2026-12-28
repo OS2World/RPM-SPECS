@@ -17,9 +17,10 @@ packages.
 Put `sdl3-os2-3.4.22-a3.zip` from the release into `SOURCES\` (not in git).
 SHA-256 `a93f1b0fe2a318de8af723d42961402b63ad6708b8348aca6b55d4629f2906c9`
 
-Release 2 also needs `SOURCES\sdl3-fixed.dll` (not in git): `sdl3.dll` built from
+Releases 2 and 3 also need `SOURCES\sdl3-fixed.dll` (not in git): `sdl3.dll` built from
 the a3 sources with `SOURCES\os2-sdl3-fixes.patch` applied
-(LIB-SDL3-os2 commit `6c802ba`). It fixes black windows
+(release 3 also has the joystick fix). It fixes joysticks reading as held down when
+`GAMEPAD.SYS` is loaded and no pad is connected, black windows
 (created hidden, then shown) and unmasked FPU exceptions. Drop both once an SDL3
 release contains the fixes.
 

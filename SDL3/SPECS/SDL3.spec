@@ -9,7 +9,7 @@
 
 Name:           SDL3
 Version:        3.4.22
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        Cross-platform multimedia library
 License:        Zlib
 Group:          System/Libraries
@@ -288,9 +288,13 @@ rm -rf %{buildroot}
 %{_includedir}/SDL3_net
 
 %changelog
+* Mon Dec 28 2026 OS2World <OS2World@users.noreply.github.com> 3.4.22-3
+- sdl3.dll: with GAMEPAD.SYS and no pad connected, the joysticks read as held up and
+  left with every button down.
+
 * Sun Dec 27 2026 Martin Iturbide <martiniturbide@gmail.com> 3.4.22-2
 - sdl3.dll: windows created hidden and then shown were black; PM start no longer
   leaves FPU exceptions unmasked. Patch in os2-sdl3-fixes.patch.
 
-* Sat Dec 26 2026 Martin Iturbide <martiniturbide@gmail.com> 3.4.22-2
+* Sat Dec 26 2026 Martin Iturbide <martiniturbide@gmail.com> 3.4.22-1
 - First package, from the v3.4.22-a3 binary release.

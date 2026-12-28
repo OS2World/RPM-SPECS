@@ -103,3 +103,19 @@ index 261c957..ee90102 100644
          return NULL;
      }
  
+diff --git a/sdl3/src/joystick/os2/SDL_os2joystick.c b/sdl3/src/joystick/os2/SDL_os2joystick.c
+index 4595250..13dedc9 100644
+--- a/sdl3/src/joystick/os2/SDL_os2joystick.c
++++ b/sdl3/src/joystick/os2/SDL_os2joystick.c
+@@ -400,6 +400,11 @@ static void OS2_JoystickUpdate(SDL_Joystick *joystick)
+         return;
+     }
+     st = iobuf->status;
++    /* GAMEPAD$ with no pad feeding it reads all zeros, which would be every stick hard up and
++     * left with every button down (0 = pressed).  Report nothing until there is data. */
++    if (!(st.Ax | st.Ay | st.Bx | st.By | st.butMask)) {
++        return;
++    }
+     now = SDL_GetTicksNS();
+ 
+     pos[0] = (stick->port == 1) ? st.Bx : st.Ax;

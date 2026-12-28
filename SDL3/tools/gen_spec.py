@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Write SPECS/SDL3.spec. usage: python tools/gen_spec.py  (from RPM/SDL3)"""
 
-ZIPVER, SDLVER, REL = "3.4.22-a3", "3.4.22", "2"
+ZIPVER, SDLVER, REL = "3.4.22-a3", "3.4.22", "3"
 # package, version, dll base, include dir, pkg-config name, extra DLLs, summary, description
 ADDONS = [
     ("SDL3_image", "3.4.10", "sdl3img", "SDL3_image", "sdl3-image", [],
@@ -153,11 +153,15 @@ for n, v, dll, inc, pcn, extra, summ, desc in ADDONS:
 """ % dict(n=n, lic=lic, patch=patch, dll=dll, pcn=pcn, inc=inc))
 
 w("""%changelog
+* Mon Dec 28 2026 OS2World <OS2World@users.noreply.github.com> 3.4.22-3
+- sdl3.dll: with GAMEPAD.SYS and no pad connected, the joysticks read as held up and
+  left with every button down.
+
 * Sun Dec 27 2026 Martin Iturbide <martiniturbide@gmail.com> 3.4.22-2
 - sdl3.dll: windows created hidden and then shown were black; PM start no longer
   leaves FPU exceptions unmasked. Patch in os2-sdl3-fixes.patch.
 
-* Sat Dec 26 2026 Martin Iturbide <martiniturbide@gmail.com> """ + SDLVER + "-" + REL + """
+* Sat Dec 26 2026 Martin Iturbide <martiniturbide@gmail.com> """ + SDLVER + """-1
 - First package, from the v""" + ZIPVER + """ binary release.
 """)
 with open("SPECS/SDL3.spec", "w", newline="\n") as fh:
