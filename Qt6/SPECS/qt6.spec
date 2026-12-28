@@ -15,7 +15,7 @@
 
 Name:           qt6
 Version:        6.12.1
-Release:        0.6.%{zipdate}%{?dist}
+Release:        0.7.%{zipdate}%{?dist}
 Summary:        Qt 6 for OS/2 (all runtime components)
 License:        LGPLv3 or GPLv2 or GPLv3
 Group:          System/Libraries
@@ -555,6 +555,9 @@ fi
 %files qtwebsockets-devel -f %{_specdir}/files/qtwebsockets-devel.list
 
 %changelog
+* Sun Dec 27 2026 Martin Iturbide <martiniturbide@gmail.com> 6.12.1-0.7.20261227
+- WebEngine DLL replaced again by the upstream (same file name, built 27 Dec).
+
 * Sat Dec 26 2026 Martin Iturbide <martiniturbide@gmail.com> 6.12.1-0.6.20261227
 - New WebEngine DLL (qt6weben-6.140.1-20261227) over the 20261217 release.
 
