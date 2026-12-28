@@ -3,7 +3,7 @@
 # Nothing is compiled: the zip is installed as shipped, under %{qt6dir}.
 
 %global qt6dir %{_libdir}/qt6
-%global zipdate 20261227
+%global zipdate 20261228
 %global basedate 20261217
 
 # Prebuilt LX binaries: never strip or scan them. The netlabs rpm-build has no
@@ -15,14 +15,14 @@
 
 Name:           qt6
 Version:        6.12.1
-Release:        0.7.%{zipdate}%{?dist}
+Release:        0.8.%{zipdate}%{?dist}
 Summary:        Qt 6 for OS/2 (all runtime components)
 License:        LGPLv3 or GPLv2 or GPLv3
 Group:          System/Libraries
 Vendor:         OS2World
 URL:            https://smedley.id.au/
 Source0:        qt6-%{version}-webengine-6.140.1-os2-%{basedate}.zip
-Source1:        qt6weben-6.140.1-20261227-qt-6.12.1.zip
+Source1:        qt6weben-6.140.1-20261228-qt-6.12.1.zip
 AutoReqProv:    no
 Requires:       %{name}-qt5compat%{?_isa} = %{version}-%{release}
 Requires:       %{name}-qtbase%{?_isa} = %{version}-%{release}
@@ -555,6 +555,9 @@ fi
 %files qtwebsockets-devel -f %{_specdir}/files/qtwebsockets-devel.list
 
 %changelog
+* Mon Dec 28 2026 Martin Iturbide <martiniturbide@gmail.com> 6.12.1-0.8.20261228
+- New WebEngine DLL from the upstream (qt6weben-6.140.1-20261228).
+
 * Sun Dec 27 2026 Martin Iturbide <martiniturbide@gmail.com> 6.12.1-0.7.20261227
 - WebEngine DLL replaced again by the upstream (same file name, built 27 Dec).
 

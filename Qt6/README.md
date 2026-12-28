@@ -3,10 +3,10 @@
 Repackages Paul Smedley's binary release into RPMs, split by Qt component like
 the Qt5 RPMs. Nothing is compiled.
 
-Release 0.7 (2026-12-27). Packages:
-https://github.com/OS2World/RPM-SPECS/releases/tag/qt6-6.12.1-0.7.20261227
+Release 0.8 (2026-12-28). Packages:
+https://github.com/OS2World/RPM-SPECS/releases/tag/qt6-6.12.1-0.8.20261228
 
-Installed on the ArcaOS 5.1.1 Dev VM (2026-12-26); Dooble 2026.12.25 runs on it.
+Installed on the ArcaOS 5.1.1 Dev VM (2026-12-28); Dooble 2026.12.25 runs on it.
 
 ## Sources
 
@@ -15,7 +15,7 @@ Both are saved in `download\`.
 | File | Bytes | SHA-256 |
 |---|---|---|
 | https://smedley.id.au/tmp/qt6-6.12.1-webengine-6.140.1-os2-20261217.zip (full release) | 390,221,584 | `252e3a34256db7f6dc2cc1ce36846176a271852b2d224a0772c1768927c92632` |
-| https://smedley.id.au/tmp/qt6weben-6.140.1-20261227-qt-6.12.1.zip (new WebEngine DLL only) | 132,851,053 | `f2c2ede101d668b31242ccc05e3e5de21e199691d3f54a9a415b4b579b4dfce9` |
+| https://smedley.id.au/tmp/qt6weben-6.140.1-20261228-qt-6.12.1.zip (new WebEngine DLL only) | 132,860,087 | `d32cd0333aade384bf4fe1d7c3faaa0acee98149733292e007931c7c99efb0ec` |
 
 The second zip replaces `lib\Qt6WebEn.dll` at build time.
 
