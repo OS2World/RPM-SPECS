@@ -15,6 +15,7 @@ built packages or the upstream binaries they repackage.
 | [`DiUnpack`](DiUnpack/) | `diunpack` | IBM disk image unpacker |
 | [`FT`](FT/) | `ft` | File Type Modifier REXX script |
 | [`AssoEdit`](AssoEdit/) | `AssoEdit` | Workplace Shell association editor |
+| [`SDL3`](SDL3/) | `SDL3`, `SDL3-devel`, `SDL3_image`, `_ttf`, `_mixer`, `_net` | SDL 3.4.22 alpha and satellite libraries |
 
 Each folder has its own README with the source of the upstream files and how
 to build.
